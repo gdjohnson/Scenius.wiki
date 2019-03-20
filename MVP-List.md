@@ -1,8 +1,8 @@
 Scenius is a clone of Genius, the web annotation platform.
 
-###Hosting on Heroku (19.03.26)
+### Hosting on Heroku (19.03.26)
 
-###Auth: Account creation, login, and demos (19.03.28)
+### Auth: Account creation, login, and demos (19.03.28)
 +Users can sign up, sign in, and log out.
 +Users can use a demo login to try the site.
 +Users can't use certain features without logging in (adding annotations & upvoting).
