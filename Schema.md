@@ -26,7 +26,8 @@ artist_id | integer | not null, indexed, foreign key
 producer_id | integer | foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
-+ track year comes from corresponding `album` year
++ track year and cover art url come from relevant `album` association 
++ artist_id is independent of album artist_id insofar as albums can have multiple contributing artists
 + poster_id references the `user` responsible for adding the track to the database
 + album_id references the `album` the track belongs to
 + artist_id and producer_id reference the `artists` the track belongs to
