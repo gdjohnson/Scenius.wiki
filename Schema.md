@@ -26,7 +26,7 @@ artist_id | integer | not null, indexed, foreign key
 producer_id | integer | foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
-+ track year and cover art url come from relevant `album` association 
++ track year and artwork url come from relevant `album` association 
 + artist_id is independent of album artist_id insofar as albums can have multiple contributing artists
 + poster_id references the `user` responsible for adding the track to the database
 + album_id references the `album` the track belongs to
@@ -40,7 +40,7 @@ id | integer | not null, primary key
 title | string | not null, indexed
 artist_id | integer | not null, indexed, foreign key
 year | integer | not null, foreign key
-cover_url | url | 
+artwork_url | url | 
 created_at | datetime | not null
 updated_at | datetime | not null
 + artist_id references the `artist` associated with the album
