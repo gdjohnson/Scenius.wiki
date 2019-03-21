@@ -5,21 +5,21 @@
       1: {
         id: 1,
         username: "bryan_ferry",
-        annotation_ids: 1, 16,
+        annotation_ids: [1, 16],
         comment_ids: [],
-        track_ids: 2
+        track_ids: [2]
       },
       2: {
         id: 2,
         username: "andyMackay1",
-        annotation_ids: 2, 3,
-        comment_ids: 6, 7,
-        track_ids: 1
+        annotation_ids: [2, 3],
+        comment_ids: [6, 7],
+        track_ids: [1]
       },
       3: {
         id: 3,
         username: "brian_3n0",
-        annotation_ids: 12,
+        annotation_ids: [12],
         comment_ids: [],
         track_ids: []
       }
@@ -76,6 +76,8 @@
         poster_id: 2, 
         artist_id: 3, 
         producer_id: 6,
+        annotations: [1, 2],
+        comments: [7, 13]
       },
       2: {
         id: 2,
@@ -85,6 +87,8 @@
         poster_id: 1,
         artist_id: 3,
         producer_id: null,
+        annotations: [3],
+        comments: [8, 12]
       }
     }
     albums: {
@@ -93,7 +97,8 @@
         title: "Flesh + Blood",
         year: 1980,
         artist_id: 3, 
-        artwork_url: '/folder/file'
+        artwork_url: '/folder/file',
+        tracks: [2, 4, 17, 34]
       },
       2: {
         id: 2,
@@ -101,6 +106,7 @@
         year: 1982, 
         artist_id: 3,
         artwork_url: '/folder/file2'
+        tracks: [1, 3, 5, 6, 7, 9, 11]
       }
     }
   },
@@ -108,7 +114,8 @@
       3: {
         id: 3,
         name: "Roxy Music",
-        image_url: '/folder/file'
+        image_url: '/folder/file',
+        albums: [1, 2]
       },
     }
   },
