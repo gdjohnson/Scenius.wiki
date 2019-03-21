@@ -24,7 +24,7 @@ lyrics | text | not null
 poster_id | integer | not null, indexed, foreign key
 album_id | integer | not null, indexed, foreign key
 artist_id | integer | not null, indexed, foreign key
-producer_id | integer | not null, indexed, foreign key
+producer_id | integer | foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 + poster_id references the `user` responsible for adding the track to the database
@@ -39,6 +39,7 @@ id | integer | not null, primary key
 title | string | not null, indexed
 artist_id | integer | not null, indexed, foreign key
 year | integer | not null, foreign key
+cover_url | url | 
 created_at | datetime | not null
 updated_at | datetime | not null
 + artist_id references the `artist` associated with the album
@@ -49,6 +50,7 @@ updated_at | datetime | not null
 |-------------|-----------|---------|
 id | integer | not null, primary key
 name | string | not null, indexed
+image_url | url | 
 created_at | datetime | not null
 updated_at | datetime | not null
 + index on artist name
