@@ -24,11 +24,12 @@ lyrics | text | not null
 poster_id | integer | not null, indexed, foreign key
 album_id | integer | not null, indexed, foreign key
 artist_id | integer | not null, indexed, foreign key
+producer_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
-+ poster_id references the user responsible for adding the track to the database
-+ album_id references the album the track belongs to
-+ artist_id references the artist the track belongs to
++ poster_id references the `user` responsible for adding the track to the database
++ album_id references the `album` the track belongs to
++ artist_id and producer_id reference the `artists` the track belongs to
 + index on author_id, album_id, artist_id
 
 ### Albums
@@ -40,7 +41,7 @@ artist_id | integer | not null, indexed, foreign key
 year | integer | not null, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
-+ artist_id references the artist associated with the album
++ artist_id references the `artist` associated with the album
 + index on title, artist_id
 
 ### Artists
@@ -56,12 +57,24 @@ updated_at | datetime | not null
 | column name | data type | details |
 |-------------|-----------|---------|
 id | integer | not null, primary key
+body | text | not null
+line | integer | not null
 track_id | integer | not null, indexed, foreign_key
 user_id | integer | not null, indexed, foreign_key
 created_at | datetime | not null
 updated_at | datetime | not null
-+ user_id references the annotation's authoring user
++ user_id references the annotation's authoring `user`
++ 'line' references the specific text fragment annotated, of a length and location chosen by the annotation user; the line is designated with an <a href> wrapper and id  
 + index on track_id
 
-
 ### Comments
+| column name | data type | details |
+|-------------|-----------|---------|
+id | integer | not null, primary key
+title | string | not null
+body | text | not null
+user_id | integer | not null, indexed
+track_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
++ index on user_id
