@@ -64,7 +64,7 @@ user_id | integer | not null, indexed, foreign_key
 created_at | datetime | not null
 updated_at | datetime | not null
 + user_id references the annotation's authoring `user`
-+ 'line' references the specific text fragment annotated, of a length and location chosen by the annotation user; the line is designated with an <a href> wrapper and id  
++ 'line' references the specific text fragment annotated, of a length and location chosen by the annotation user; the line is designated with an a-href wrapper and id  
 + index on track_id
 
 ### Comments
