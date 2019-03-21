@@ -19,7 +19,6 @@ updated_at | datetime |not null
 |-------------|-----------|---------|
 id | integer |not null, primary key
 title | string | not null
-year | string | not null
 lyrics | text | not null
 poster_id | integer | not null, indexed, foreign key
 album_id | integer | not null, indexed, foreign key
@@ -27,6 +26,7 @@ artist_id | integer | not null, indexed, foreign key
 producer_id | integer | foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
++ track year comes from corresponding `album` year
 + poster_id references the `user` responsible for adding the track to the database
 + album_id references the `album` the track belongs to
 + artist_id and producer_id reference the `artists` the track belongs to
