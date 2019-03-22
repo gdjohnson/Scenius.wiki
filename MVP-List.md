@@ -28,4 +28,4 @@ Scenius is a clone of Genius, the web annotation platform.
 + Individual annotations can be upvoted or downvoted.
 + Comments can be upvoted or downvoted.
 
-### A production README
+### A production README (19.05.05)
