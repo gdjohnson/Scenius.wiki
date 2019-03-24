@@ -65,7 +65,7 @@ updated_at | datetime |
 |-------------|-----------|---------|
 id | integer | primary key
 body | text | null false
-line | integer | not null
+line | integer | null false
 track_id | integer | null false, indexed, foreign_key
 user_id | integer | null false, indexed, foreign_key
 created_at | datetime | 
@@ -77,11 +77,11 @@ updated_at | datetime |
 ### Comments
 | column name | data type | details |
 |-------------|-----------|---------|
-id | integer | not null, primary key
-title | string | not null
-body | text | not null
-user_id | integer | not null, indexed
-track_id | integer | not null, indexed
-created_at | datetime | not null
-updated_at | datetime | not null
+id | integer | null false, primary key
+title | string | null false
+body | text | null false
+user_id | integer | null false, indexed
+track_id | integer | null false, indexed
+created_at | datetime | 
+updated_at | datetime | 
 + index on user_id
