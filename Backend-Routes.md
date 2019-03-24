@@ -35,6 +35,8 @@
 | `GET` | /api/albums | Returning album list (e.g. on `artist` show)
 
 #### Artist 
+| Method | URL | Function |
+| --- | --- | --- |
 | `POST` | /api/artists/:id/ | Adding a new artist
 | `PATCH` | /api/artists/:id | Editing an arist
 | `GET` | /api/artists/:id | Artist show 
